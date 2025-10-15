@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "/Volumes/OC_External/Projects/Mobile App/Packages/pdf_render/android/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Volumes/OC_External/Development/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Volumes/OC_External/Projects/Mobile App/Packages/pdf_render/android/.cxx/RelWithDebInfo/5m3w6l25/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Volumes/OC_External/Development/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Volumes/OC_External/Projects/Mobile App/Packages/pdf_render/android/.cxx/RelWithDebInfo/5m3w6l25/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "bbhelper::@6890427a1f51a3e7e1df": {
+      "artifactName": "bbhelper",
+      "abi": "x86",
+      "output": "/Volumes/OC_External/Projects/Mobile App/Packages/pdf_render/test_app/build/pdf_render/intermediates/cxx/RelWithDebInfo/5m3w6l25/obj/x86/libbbhelper.so",
+      "runtimeFiles": []
+    }
+  }
+}

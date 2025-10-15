@@ -1,0 +1,5 @@
+# ninja log v5
+40	84	1760512281000000000	/Volumes/OC_External/Projects/Mobile App/Packages/pdf_render/test_app/build/pdf_render/intermediates/cxx/Debug/5jvdu2s1/obj/x86/libbbhelper.so	cd0414a0c17eb3c
+0	39	1760512281000000000	CMakeFiles/bbhelper.dir/c++/directBufferAndroid.cpp.o	e944f6da79f51a0c
+0	106	1760512909000000000	CMakeFiles/bbhelper.dir/c++/directBufferAndroid.cpp.o	480de010f598d36a
+107	175	1760512909000000000	/Volumes/OC_External/Projects/Mobile App/Packages/pdf_render/test_app/build/pdf_render/intermediates/cxx/Debug/5jvdu2s1/obj/x86/libbbhelper.so	bd8633e7e9e962d0
